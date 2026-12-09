@@ -1,0 +1,22 @@
+<template>
+    <lightning-card title="Map in LWC Demo">
+        <div class="slds-p-around_medium">
+            <div class="slds-box">
+                <template lwc:if={mapMarkers.length}>
+                     <lightning-map
+                     zoom-level="10"
+                     show-legend="true"
+                     show-labels="true"
+                     map-markers={mapMarkers}
+                     markers-title={markersTitle}
+                     onmarkerselect={handleMarkerSelect}
+                    selected-marker-value={selectedMarker}
+                ></lightning-map>
+                </template>
+                <template lwc:else>
+                     <lightning-spinner alternative-text="Loading"></lightning-spinner>
+                </template>
+            </div>
+        </div>
+    </lightning-card>
+</template>

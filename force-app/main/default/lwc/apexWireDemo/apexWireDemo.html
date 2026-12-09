@@ -1,0 +1,33 @@
+<template>
+    <lightning-card title="Apex Wire to property Demo">
+        <div class="slds-m-around_medium">
+            <template lwc:if={accounts.data}>
+                <lightning-datatable
+                  key-field="Id"
+                  data={accounts.data}
+                  columns={columns}
+                ></lightning-datatable>
+
+            </template>
+        </div>
+    </lightning-card>
+
+    <br>
+
+     <lightning-card title="Apex Wire to Function Demo "> 
+        <div class="slds-m-around_medium">
+            <template lwc:if={accountList}>
+                <template for:each={accountList} for:item="account">
+                    <div class="slds-box slds-theme_default slds-m-bottom_small" key={account.Id}>
+                        <p><strong>Id:</strong> {account.Id}</p>
+                        <p><strong>Name:</strong> {account.Name}</p>
+                        <p><strong>Type:</strong> {account.newType}</p>
+                        <p><strong>Industry:</strong> {account.Industry}</p>
+                        <p><strong>Annual Revenue:</strong> {account.AnnualRevenue}</p>
+                    </div>
+                </template>
+
+            </template>
+        </div>
+    </lightning-card>
+</template>

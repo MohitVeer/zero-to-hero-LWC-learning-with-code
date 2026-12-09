@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="Get related list records">
+        <div class="slds-m-around_medium">
+            <template lwc:if={relatedList}>
+                <template for:each={relatedList} for:item="record">
+                    <div key={record.fields.Id.value}>
+                        <p>Name : {record.fields.Name.value}</p>
+                        <p>Title : {record.fields.Title.value}</p>
+                        <p>Phone : {record.fields.Phone.value}</p>
+                        <p>Email : {record.fields.Email.value}</p>
+                    </div>
+                </template>
+            </template>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,30 @@
+<template>
+    <lightning-card title="Get Related List Info demo">
+        <div class="slds-m-around_medium">
+            <template lwc:if={relatedListInfo}>
+                <template for:each={relatedListInfo} for:item="column">
+                    <div key={column.fieldApiName}>
+                        <p>Field API Name : {column.fieldApiName}</p>
+                        <!-- <p>Label : {column.label}</p>
+                        <p>DataType : {column.dataType}</p>
+                        <p>Sortable : {column.sortable}</p>
+                        <p>Visible : {column.visible}</p>
+                        <p>Hidden : {column.hidden}</p>
+                        <p>Required : {column.required}</p>
+                        <p>ReadOnly : {column.readOnly}</p>
+                        <p>AutoNumber : {column.autoNumber}</p>
+                        <p>Unique : {column.unique}</p>
+                        <p>Formula : {column.formula}</p>
+                        <p>Default Value : {column.defaultValue}</p>
+                        <p>Default Value Formula : {column.defaultValueFormula}</p>
+                        <p>Default Value Formula Type : {column.defaultValueFormulaType}</p>
+                        <p>Default Value Formula Object : {column.defaultValueFormulaObject}</p>
+                        <p>Default Value Formula Field : {column.defaultValueFormulaField}</p>
+                        <p>Default Value Formula Object Field : {column.defaultValueFormulaObjectField}</p>
+                        <p>Default Value Formula Object Field Type : {column.defaultValueFormulaObjectFieldType}</p> -->
+                    </div>
+                </template>
+            </template>
+        </div>
+    </lightning-card>
+</template>

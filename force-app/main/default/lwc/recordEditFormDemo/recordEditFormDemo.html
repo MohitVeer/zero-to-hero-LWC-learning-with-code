@@ -1,0 +1,29 @@
+<template>
+    <lightning-card title="Lightning Record Edit Form">
+        <div class="slds-m-around_medium">
+            <lightning-record-edit-form 
+            object-api-name={objectName}
+            record-id="003g50000091i1pAAA"
+            onsuccess={successHandler}
+            onerror={errorHandler}>
+                <lightning-messages></lightning-messages>
+                <div class="slds-grid slds-gutter">
+                     <div class="slds-col slds-size_6-of-12">
+                        <lightning-input-field field-name={fieldList.titleField}></lightning-input-field>
+                        <lightning-input-field field-name={fieldList.nameField}></lightning-input-field>
+                        <lightning-input-field field-name={fieldList.accountIdField}></lightning-input-field>
+                     </div>
+                     <div class="slds-col slds-size_6-of-12">
+                        <lightning-input-field field-name={fieldList.emailField}></lightning-input-field>
+                        <label for="emailField">Enter Email</label>
+                        <lightning-input-field variant="label-hidden" field-name={fieldList.phoneField}></lightning-input-field>
+                     </div>
+                </div>
+                <div class="slds-m-top_medium slds-text-align_right">
+                    <lightning-button class="slds-m-top_small" variant="neutral" type="reset" label="Cancel" onclick={handleReset}></lightning-button>
+                    <lightning-button class="slds-m-top_small slds-m-left_medium" variant="brand" type="submit" label="Save"></lightning-button>
+                </div>
+            </lightning-record-edit-form>
+        </div>
+    </lightning-card>
+</template>

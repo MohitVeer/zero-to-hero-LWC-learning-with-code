@@ -1,0 +1,34 @@
+<template>
+    <lightning-card title="Reusable Modal">
+        <div class="slds-p-around_medium">
+            <lightning-button variant="brand" label="Open Modal" onclick={openModal}></lightning-button>
+            <lightning-button variant="brand" label="Open Modal For Saving" onclick={openSecondModal} class="slds-m-left_small"></lightning-button>
+        </div>
+    </lightning-card>    
+    <template lwc:if={isOpen}>
+        <c-modal onclose={closeHandler}>
+            <h2 slot="title">Modal Title</h2>
+            <div slot="bodyContent">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi voluptates nobis, voluptas impedit rem deserunt quod vitae incidunt inventore consequatur ipsa eaque ducimus expedita voluptatem porro dolores suscipit quam ab! Laudantium explicabo rem ipsum corrupti delectus odit dolorem natus sed eum illo, possimus, quaerat inventore dicta. Debitis voluptates pariatur placeat?</p><br>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui possimus sit et sint iste! Explicabo voluptate officiis tenetur delectus omnis?</p>
+            </div>
+            
+            <div slot="footer">
+                <lightning-button variant="neutral" label="Cancel" onclick={closeHandler}></lightning-button>
+                <lightning-button variant="brand" label="Save" class="slds-m-left_small"></lightning-button>
+            </div>
+        </c-modal>
+    </template>
+    <template lwc:if={isOpenSecond}>
+        <c-modal onclose={secondCloseHandler}>
+            <h2 slot="title">Second Modal Title</h2>
+            <div slot="bodyContent">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui possimus sit et sint iste! Explicabo voluptate officiis tenetur delectus omnis?</p>
+            </div>
+            
+            <div slot="footer">
+                <lightning-button variant="neutral" label="Cancel" onclick={secondCloseHandler}></lightning-button>
+            </div>
+        </c-modal>
+    </template>
+</template>

@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="Life Cycle Parent Card">
+        <div class="slds-m-around_medium">
+            <lightning-button label={buttonLabel} onclick={handleClick}></lightning-button>
+        
+            <template lwc:if={isChildVisible}>
+                <c-life-cycle-child></c-life-cycle-child>  
+            </template>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Lightning Alert Demo">
+        <div class="slds-m-around_medium">
+            <lightning-button variant="brand" label="Default Alert" name="Default"
+            onclick={handleClick}></lightning-button>
+            <lightning-button variant="brand" label="Success Alert" onclick={handleClick} name="success" class="slds-m-left_medium"></lightning-button>
+             <lightning-button variant="brand" label="Error Alert" onclick={handleClick} name="error" class="slds-m-left_medium"></lightning-button>
+            <lightning-button variant="brand" label="Warning Alert" onclick={handleClick} name="warning" class="slds-m-left_medium"></lightning-button>
+            <lightning-button variant="brand" label="Info Alert" onclick={handleClick} name="info" class="slds-m-left_medium"></lightning-button>
+        </div>
+    </lightning-card>
+</template>

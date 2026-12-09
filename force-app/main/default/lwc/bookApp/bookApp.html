@@ -1,0 +1,33 @@
+<template>
+    <lightning-card title="Book App" icon-name="custom:custom63">
+        <div class="slds-p-around_medium">
+            <div class="slds-p-around_medium">
+                <lightning-input label="Search Books" value={query} onchange={handleInputChange}></lightning-input>
+            </div>
+             <lightning-layout multiple-rows>
+                <template lwc:if={books}>
+                    <template for:each={books} for:item="book">
+                        <lightning-layout-item size="3" padding="around-small" key={book.id}>
+                            <div class="slds-box slds-p-around_medium slds-text-align_center">
+                                <img src={book.thumbnail} alt={book.title} height="200"/>
+                                <div class="slds-text-align_left">
+                                    <div class="slds-text-heading_small slds-p-vertical_medium">
+                                        <strong>Name - </strong> {book.title} 
+                                    </div>
+                                    <div><strong>Published Year - </strong> {book.publishedDate}</div>
+                                    <div><strong>Average Rating - </strong>{book.averageRating}</div>
+                                    <div><strong>Author - </strong>{book.authors}</div>
+                                    <div><strong>Publisher - </strong>{book.publisher}</div>
+                                </div>
+                                <div class="slds-text-align_right slds-m-top_medium">
+                                    <lightning-button variant="neutral" label="Preview" data-url={book.previewLink} onclick={handlePreview} disabled={book.isPreviewDisabled}></lightning-button>
+                                    <lightning-button variant="brand" label="Buy Now" class="slds-m-left_medium" onclick={handleBuyNow} data-url={book.buyLink} disabled={book.isBuyDisabled}></lightning-button>
+                                </div>f
+                            </div>
+                        </lightning-layout-item>
+                    </template>
+                </template>
+             </lightning-layout>
+        </div>
+    </lightning-card>
+</template>

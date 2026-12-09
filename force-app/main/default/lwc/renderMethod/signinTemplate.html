@@ -1,0 +1,15 @@
+<template>
+    <lightning-card title="Sign Up Template">
+        <div class="slds-m-around_medium">
+            <h2 class="slds-m-bottom_medium slds-text-heading_small">Please fill the form</h2>
+                <form action="">
+                    <lightning-input type="email" label="Email Address"></lightning-input>
+                    <lightning-input type="password" label="Password"></lightning-input>
+                    <div class="slds-text-align_right slds-m-top_medium">
+                    <lightning-button variant="neutral" label="Back" title="back" onclick={handleClick}></lightning-button>
+                    <lightning-button variant="brand" label="Sign In" title="signin" onclick={submitHandler} class="slds-m-left_small"></lightning-button>
+                    </div>
+                </form>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,19 @@
+<template>
+    <lightning-card title="Apex Imperative Demo">
+        <div class="slds-m-around_medium">
+            <lightning-button variant="neutral" label="Call Account Method" onclick={handleClick}></lightning-button>
+       
+            <template lwc:if={acounts}>
+                <template for:each={acounts} for:item="account">
+                    <div class="slds-box slds-theme_default slds-m-bottom_small slds-m-top_medium" key={account.Id}>
+                        <p><strong>Id:</strong> {account.Id}</p>
+                        <p><strong>Name:</strong> {account.Name}</p>
+                        <p><strong>Type:</strong> {account.Type}</p>
+                        <p><strong>Industry:</strong> {account.Industry}</p>
+                        <p><strong>Annual Revenue:</strong> {account.AnnualRevenue}</p>
+                    </div>
+                </template>
+            </template>
+        </div>
+    </lightning-card>   
+</template>

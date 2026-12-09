@@ -1,0 +1,32 @@
+<template>
+    <!-- Data Binding -->
+
+    <!-- Two Ways Data Binding -->
+    <lightning-card title="Two Ways Data Binding" icon-name="custom:custom14">
+        <div class="slds-p-around_medium lgc-bg">
+            <h1>Hello, {fullName}!</h1>
+            <p class="slds-m-top_small">I am a {title}</p>
+            <lightning-input class="slds-m-top_small" type="text" label="Enter Your Title" onkeyup={changeHandler}></lightning-input>
+        </div>
+    </lightning-card>
+
+</br>
+    <!-- @track Property -->
+    <lightning-card title="@track Property" icon-name="custom:custom14">
+        <div class="slds-p-around_medium lgc-bg">
+            <h1>Hello, {fullName}!</h1>
+            <p class="slds-m-top_small">I live in {address.city}</p>
+            <lightning-input class="slds-m-top_small" type="text" label="Enter Your Title" onkeyup={trackHandler}></lightning-input>
+        </div>
+    </lightning-card>
+
+    </br>
+    <!-- Getter Property -->
+    <lightning-card title="Getter Property" icon-name="custom:custom14">
+        <div class="slds-p-around_medium lgc-bg">
+            <h3>The first username is {firstUser}</h3>
+            <p>The multiplication of {num1} & {num2} is {multiplication}</p>
+        </div>
+    </lightning-card>
+
+</template>

@@ -1,0 +1,30 @@
+<template>
+    <!-- Example of simple data -->
+    <c-p2c-alert-cmp message="hurry! I got the data." card-heading="P2C Primitive data communication" number="20" is-valid></c-p2c-alert-cmp>
+
+    <div class="slds-m-bottom_medium"></div>
+
+    <!-- Example of Complex Data  -->
+    <c-p2c-carousel-component carousel-details={carouselData}></c-p2c-carousel-component>
+
+    <!-- Example of data passing on action -->
+
+    <div class="slds-m-bottom_medium"></div>
+    <lightning-card title="Parent to child communication on action at parent component">
+        <div class="slds-m-around_medium">
+            <lightning-input type="number" label="Enter Percentage" onkeyup={handleChange} value={percentage}></lightning-input>
+            <div class="slds-m-bottom_medium"></div>
+            <c-p2c-progress-component precentage-value={percentage}></c-p2c-progress-component>
+        </div>
+    </lightning-card>
+
+    <!-- Example of calling child method from parent -->
+     <div class="slds-m-bottom_medium"></div>
+    <lightning-card title="Calling child method from parent component">
+        <div class="slds-m-around_medium">
+            <lightning-button variant="brand" label="Reset Value" onclick={handleClick}></lightning-button>
+            <div class="slds-m-bottom_medium"></div>
+            <c-p2c-slider-component></c-p2c-slider-component>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,58 @@
+<template>
+    <lightning-card title="Conditional Rendering Example">
+        <div class="slds-m-around_medium">
+           <lightning-button variant="brand" label={buttonLabel} onclick={showMessage}></lightning-button>
+              <template if:true={isMessageVisible}>
+                <p class="slds-m-top_medium">Hello, this is a conditionally rendered message!</p>
+              </template>
+              <template if:false={isMessageVisible}>
+                <p class="slds-m-top_medium">Hello, You haven't clicked on the button yet.</p>
+              </template>
+
+              <!-- Message based of input value of hello -->
+              <lightning-input type="text" label="Enter hello to see the text" onkeyup={handleInputChange}></lightning-input>
+              <template if:true={displayMessage}>
+                <p class="slds-m-top_medium">Hurry!!! You have entered the correct value.</p>
+              </template>
+              
+            </div>
+        </lightning-card>
+        <!-- Updated directives examples -->
+
+        <div class="slds-m-top_medium"></div>
+
+    <lightning-card title="lwc:if and else example">
+        <div class="slds-m-around_medium">
+            <lightning-button label={toggleButtonLabel} onclick={toggleMessage}></lightning-button>
+           
+            <template lwc:if={shownMessage}>
+                <p class="slds-m-top_medium">This message is shown because shownMessage is true.</p>
+            </template>
+             <template lwc:else>
+                <p class="slds-m-top_medium">This message is shown because shownMessage is false.</p>
+            </template>
+        </div>
+    </lightning-card>
+        <div class="slds-m-top_medium"></div>
+
+
+    <!-- lwc:if and lwc:else & lwc:elseif -->
+     <lightning-card title="lwc:if, lwc:else & lwc:elseif">
+        <div class="slds-m-around_medium">
+            <lightning-input label="Country Name" value={newCountry} onchange={changeHandle}></lightning-input>
+           
+            <template lwc:if={isUSA}>
+                <p class="slds-m-top_medium">Yes, You are in USA.</p>
+            </template>
+             <template lwc:elseif={isIndia}>
+                <p class="slds-m-top_medium">Yes, You are in India.</p>
+            </template>
+            <template lwc:else>
+                <p class="slds-m-top_medium">You are neither in USA nor India.</p>
+            </template>
+            
+            
+
+        </div>
+    </lightning-card>
+</template>

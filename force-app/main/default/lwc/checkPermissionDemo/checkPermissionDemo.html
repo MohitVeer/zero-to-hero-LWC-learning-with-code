@@ -1,0 +1,24 @@
+<template>
+    <lightning-card title="User Permisson Demo" icon-name="custom:custom14">
+        <div class="slds-m-around_medium">
+            <template lwc:if={hasViewAllDataAvailable}>
+                <p>Hurray!! You have View All Data Permission</p>
+            </template>
+            <template lwc:else>
+                <p>Oops!! You don't have View All Data Permission</p>
+            </template>
+        </div>
+    </lightning-card>
+
+     <lightning-card title="Custom Permission Demo" icon-name="custom:custom14">
+        <div class="slds-m-around_medium">
+            <template lwc:if={hasMyCustomPermission}>
+                <p>Hurray!! You have Custom Permission</p>
+            </template>
+            <template lwc:else>
+                <p>Oops!! You don't have Custom Permission</p>
+            </template>
+        </div>
+    </lightning-card>
+
+</template>

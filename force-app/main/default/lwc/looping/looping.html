@@ -1,0 +1,41 @@
+<template>
+    <lightning-card title="for:each loop" icon-name="custom:custom15">
+        <div class="slds-m-around_medium">
+            <template for:each={carList} for:item="car">
+                <ul key={car} class="slds-has-dividers_around-space">
+                    <li class="slds-item slds-m-bottom_small">{car}</li>
+                </ul>
+            </template>
+        </div>
+    </lightning-card>
+
+    <br>
+    <lightning-card title="iterator loop with objects" icon-name="custom:custom15">
+        <div class="slds-m-around_medium">
+            <template iterator:ceo={ceoList}>
+                <ul key={ceo.value.id} class="slds-has-dividers_around-space">
+                    <template lwc:if={ceo.first}>
+                        <div class="slds-m-bottom_small slds-box slds-theme_shade">List of TOP Companies & Their CEO's</div>
+                    </template>
+                    <li class="slds-item slds-m-bottom_small"><strong>{ceo.value.company}</strong> &nbsp;&nbsp;&nbsp;&nbsp; {ceo.value.name}</li>
+                    <template lwc:if={ceo.last}>
+                        <div class="slds-m-bottom_small slds-box slds-theme_shade">Thanks for reading the information.</div>
+                    </template>
+                </ul>
+            </template>
+        </div>
+    </lightning-card>
+
+    <br>
+    <lightning-card title="for:each loop with array of objects" icon-name="custom:custom15">
+        <div class="slds-m-around_medium">
+             <template for:each={ceoList} for:item="list">
+                <ul key={list.id} class="slds-has-dividers_around-space">
+                    <li class="slds-item slds-m-bottom_small">{list.name} &nbsp; {list.company} &nbsp;</li>
+                </ul>
+            </template>
+        </div>    
+    </lightning-card>
+
+
+</template>

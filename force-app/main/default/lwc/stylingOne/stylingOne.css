@@ -1,0 +1,7 @@
+@import 'c/cssLibrary';
+
+.css{
+    width: 80%;
+    border-radius: 5px;
+    background-color: green;
+}

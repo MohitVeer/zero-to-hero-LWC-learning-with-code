@@ -1,0 +1,14 @@
+.wrapper{
+    width: 100%;
+    background-color: lightgray;
+    border-radius: 5px;
+}
+
+.skills{
+    text-align: center;
+    padding: 10px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 10px 0;
+}

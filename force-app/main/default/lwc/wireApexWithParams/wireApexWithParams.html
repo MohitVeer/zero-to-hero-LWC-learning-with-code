@@ -1,0 +1,24 @@
+<template>
+    <lightning-card title="Apex Wire with Parameters Demo">
+        <div class="slds-m-around_medium">
+            <lightning-combobox
+              name="type"
+              label="Choose your type"
+              value={selectedType}
+              placeholder="Select Type"
+              class="slds-m-bottom_small"
+              options={typeOptions}
+              onchange={typeHandler} 
+            ></lightning-combobox>
+            <template lwc:if={filteredAccounts.data}>
+                <template for:each={filteredAccounts.data} for:item="account">
+                    <div class="slds-box slds-theme_default slds-m-bottom_small" key={account.Id}>
+                        <p><strong>Id:</strong> {account.Id}</p>
+                        <p><strong>Name:</strong> {account.Name}</p>
+                        <p><strong>Type:</strong> {account.Type}</p>
+                    </div>
+            </template>
+            </template>
+        </div>
+    </lightning-card>
+</template>

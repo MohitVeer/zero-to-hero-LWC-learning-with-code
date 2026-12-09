@@ -1,0 +1,13 @@
+<template>
+    <lightning-card icon-name="standard:account" variant="base" title="Data Validation">
+        <div class="slds-p-around_medium">
+            <lightning-input type="date" name="startDate" label="Date" value={date} onchange={datehandler}></lightning-input>
+            <lightning-input type="date" name="endDate" label="End Date" value={date} onchange={datehandler}></lightning-input>
+            <template lwc:if={error}></template>
+            <p class="slds-text-color_error">{error}</p>
+            <div class="slds-m-top_medium">
+                <lightning-button label="Submit" onclick={handleSubmit}></lightning-button>
+            </div>
+        </div>
+    </lightning-card>
+</template>

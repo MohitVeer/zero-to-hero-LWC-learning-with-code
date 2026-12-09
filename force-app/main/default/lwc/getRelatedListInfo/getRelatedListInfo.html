@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="getRelatedListInfo Demo">
+        <div class="slds-m-around_medium">
+            <template lwc:if={relatedData}>
+                <template for:each={relatedData} for:item="relatedList">
+                    <p key={relatedList.label}>{relatedList.label}</p>
+                </template>
+            </template>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="getNavItems Demo">
+        <div class="slds-m-around_medium">
+            <template lwc:if={result}>
+                    <p>Developer Name: {result.developerName}</p>
+                    <p>Object Api Name: {result.objectApiName}</p>
+                    <p>Page Reference Name: {result.pageReference.type}</p>
+                    </template>
+        </div>
+    </lightning-card>
+</template>

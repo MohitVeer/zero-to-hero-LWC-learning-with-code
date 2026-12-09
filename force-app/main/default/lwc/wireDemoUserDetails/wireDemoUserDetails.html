@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="User Details using Wire as Function" icon-name="standard:user">
+        <div class="slds-p-around_medium">
+            <p><strong>User Id:</strong> {userId}</p>
+            <template lwc:if={userDetails}>
+                <p><strong>User Name:</strong> {userDetails.Name.value}</p>
+                <p><strong>User Email:</strong> {userDetails.Email.value}</p>
+            </template>
+        </div>
+    </lightning-card>
+    <br>
+     <lightning-card title="User Details using Wire as Property" icon-name="standard:user">
+        <div class="slds-p-around_medium">
+            <p><strong>User Id:</strong> {userId}</p>
+            <template lwc:if={userDetailProperty.data}>
+                <p><strong>User Name:</strong> {userDetailProperty.data.fields.Name.value}</p>
+                <p><strong>User Email:</strong> {userDetailProperty.data.fields.Email.value}</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

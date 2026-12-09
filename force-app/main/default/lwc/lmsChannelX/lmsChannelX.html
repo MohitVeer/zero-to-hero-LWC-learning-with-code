@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="LWC LMS Component X" icon-name="custom:custom15">
+        <div class="slds-m-around_medium">
+            Message Received: <strong>{receivedMessage}</strong>
+        </div>
+        <div class="slds-m-around_medium">
+           <lightning-button label="Unsubsribe" onclick={unsubcribeMessage}></lightning-button>
+           <lightning-button label="Subscribe Again" onclick={subscribeMessageAgain}></lightning-button>
+       </div>
+    </lightning-card>
+
+    <!-- <div class="slds-m-top_medium"></div>
+    <lightning-card title="LWC X to A Communication">
+        <div class="slds-m-around_medium">
+            <lightning-input type="text" label="Enter your message to publish into LWC A" onkeyup={inputValueHandler}></lightning-input>
+        </div>
+        <div class="slds-m-top_medium">
+            <lightning-button label="Publish message" onclick={publishHandler}></lightning-button>
+        </div>
+    </lightning-card> -->
+</template>

@@ -1,0 +1,16 @@
+.github_avatar {
+    border: var(--slds-g-sizing-border-2);
+    border-radius: var(--slds-g-radius-border-4);
+    -webkit-border-radius: var(--slds-g-radius-border-4);
+    -moz-border-radius: var(--slds-g-radius-border-4);
+    -ms-border-radius: var(--slds-g-radius-border-4);
+    -o-border-radius: var(--slds-g-radius-border-4);
+}
+
+.title{
+    color: var(--slds-g-color-on-surface-3);
+}
+
+.bio{
+    color: var(--slds-g-color-on-surface-1);
+}

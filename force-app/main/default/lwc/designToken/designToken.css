@@ -1,0 +1,4 @@
+.boxBackground{
+    background-color: var(--lwc-brandAccessible);
+    color: var(--lwc-brandLight);
+}

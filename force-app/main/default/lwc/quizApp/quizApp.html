@@ -1,0 +1,73 @@
+<template>
+    <div class="slds-grid slds-gutters">
+        <div class="slds-col">
+            <!-- Lightning Card Component for Quiz -->
+            <lightning-card title="Quiz App in Lwc">
+                <div class="slds-p-around_small">
+                   
+                    <form action="">
+                        <!-- Loop through each question in the questions array -->
+                        <template for:each={questions} for:item="quiz">
+                            <div key={quiz.id}>
+                                <div> <strong>{quiz.id}. {quiz.question}</strong></div>
+                                <div class="slds-grid slds-wrap">
+                                    <!-- Render radio buttons for each option -->
+                                    <div class="slds-size_1-of-3">
+                                      <div class="slds-box_x-small slds-m-around_x-small">
+                                        <input type="radio" name={quiz.id} value="a" onchange={changeHandler} disabled={isSubmitted}>
+                                        {quiz.options.a}
+                                      </div>
+                                    </div>
+                                    <div class="slds-size_1-of-3">
+                                      <div class="slds-box_x-small slds-m-around_x-small">
+                                        <input type="radio" name={quiz.id} value="b" onchange={changeHandler} disabled={isSubmitted}>
+                                        {quiz.options.b}
+                                      </div>
+                                    </div>
+                                    <div class="slds-size_1-of-3">
+                                      <div class="slds-box_x-small slds-m-around_x-small">
+                                        <input type="radio" name={quiz.id} value="c" onchange={changeHandler} disabled={isSubmitted}>
+                                        {quiz.options.c}
+                                      </div>
+                                    </div>
+                                  </div>
+                                
+                            </div>
+                            
+                        </template>
+
+                        <!-- Display score and message after submission -->
+                        <template lwc:if={isSubmitted}>
+                            <div class={isScoredFull}>
+                                You have scored {correctAnswers} out of {questions.length}, <br>
+                                <strong> &nbsp; {resultMessage}</strong>
+                            </div>
+                        </template>
+                         <br>
+                        <!-- Submit button -->
+                        <lightning-button 
+                          variant="brand"
+                          label="Submit" 
+                          type="submit"
+                          title="Submit Quiz"
+                          class="slds-m-around_small"
+                          disabled={allNotSelected}
+                          onclick={submitHandler}
+                        ></lightning-button>
+
+                        <!-- Reset button -->
+                        <lightning-button 
+                          variant="brand"
+                          label="Resest" 
+                          type="reset"
+                          title="Reset Quiz"
+                          class="slds-m-around_small"
+                          onclick={resetHandler}
+                          disabled={isResetDisabled}  
+                        ></lightning-button>
+                    </form>
+                </div>
+            </lightning-card>
+        </div>
+    </div>
+</template>

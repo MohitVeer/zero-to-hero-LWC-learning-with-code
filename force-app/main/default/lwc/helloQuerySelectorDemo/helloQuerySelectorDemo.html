@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Query Selector Demo" icon-name="custom:custom14">
+        <div class="slds-m-around_medium">
+            <h3 class="slds-m-bottom_small">Hi, I am Query Selector Demo.</h3>
+            <template for:each={users} for:item="user">
+                <div class="name slds-m-bottom_small" key={user}>{user}</div>
+            </template>
+            <div class="slds-m-vertical_small child" lwc:dom="manual"></div>
+            <lightning-button label="Fetch Details" variant="neutral" onclick={fetchDetailsHandler}></lightning-button>
+        </div>
+    </lightning-card>
+</template>

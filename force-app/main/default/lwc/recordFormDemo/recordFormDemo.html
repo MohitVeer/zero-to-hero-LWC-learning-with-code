@@ -1,0 +1,64 @@
+<template>
+    <lightning-card title="Create record using lightning-record-form">
+        <div class="slds-m-around_medium">
+            <lightning-record-form 
+                object-api-name={objectName}
+                fields={fieldList}
+                onsuccess={successHandler}>
+            </lightning-record-form>
+        </div>
+    </lightning-card>
+
+    <br>
+
+    <lightning-card title="Display record using lightning-record-form">
+        <div class="slds-m-around_medium">
+            <lightning-record-form 
+                record-id="001g500000BfFknAAF"
+                object-api-name={objectName}
+                fields={fieldList}>
+            </lightning-record-form>
+        </div>
+    </lightning-card>
+
+     <br>
+
+    <lightning-card title="Display record in readonly mode using lightning-record-form">
+        <div class="slds-m-around_medium">
+            <lightning-record-form 
+                record-id="001g500000BfFknAAF"
+                object-api-name={objectName}
+                fields={fieldList}
+                mode="readonly">
+            </lightning-record-form>
+        </div>
+    </lightning-card>
+
+    <br>
+
+    <lightning-card title="Edit record using lightning-record-form">
+        <div class="slds-m-around_medium">
+            <lightning-record-form 
+                record-id="001g500000BfFknAAF"
+                object-api-name={objectName}
+                fields={fieldList}
+                columns="2"
+                mode="edit">
+            </lightning-record-form>
+        </div>
+    </lightning-card>
+
+    <br>
+
+    <lightning-card title="Edit record with layout using lightning-record-form">
+        <div class="slds-m-around_medium">
+        <lightning-record-form
+        record-id={recordId}
+        object-api-name={objectApiName}
+        mode="edit"
+        columns="2"
+        layout-type="Compact"
+        ></lightning-record-form>
+        </div>
+    </lightning-card>
+</template>

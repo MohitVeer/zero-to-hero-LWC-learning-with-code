@@ -1,0 +1,34 @@
+
+<template>
+    <lightning-layout multiple-rows>
+
+        <lightning-layout-item size="6" padding="around-small">
+            <lightning-card title="Total Opportunities">
+
+                <template lwc:if={pieChartLabels}>
+                    <c-charts-in-lwc type="doughnut" 
+                    chart-heading="Opportunities"
+                    chart-data={pieChartData} 
+                    chart-labels={pieChartLabels}
+                    ></c-charts-in-lwc>
+                </template>
+
+            </lightning-card>
+        </lightning-layout-item>
+
+        <lightning-layout-item size="6" padding="around-small">
+            <lightning-card title="Total Opportunities 2">
+
+                <template lwc:if={pieChartLabels.length}>
+                    <c-charts-in-lwc type="bar" 
+                    chart-heading="Zero to hero"
+                    chart-data={pieChartData} 
+                    chart-labels={pieChartLabels}
+                    ></c-charts-in-lwc>
+                </template>
+                
+            </lightning-card>
+        </lightning-layout-item>
+
+    </lightning-layout>
+</template>

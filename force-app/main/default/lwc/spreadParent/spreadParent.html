@@ -1,0 +1,9 @@
+<template>
+    <lightning-card title="lwc:spread Demo">
+        <div class="slds-m-around_medium">
+            <h2>I am parent</h2>
+            <!-- <c-spread-child user-name={childProps.userName} age={childProps.age}></c-spread-child> -->
+            <c-spread-child lwc:spread={childProps}></c-spread-child>
+        </div>
+    </lightning-card>
+</template>
